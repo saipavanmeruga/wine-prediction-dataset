@@ -1,0 +1,5 @@
+outs:
+- md5: e804a44efdea1c91b81c483ee013c655
+  size: 78115
+  hash: md5
+  path: WineQT.csv
